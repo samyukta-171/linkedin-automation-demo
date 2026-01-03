@@ -1,0 +1,8 @@
+# Ignore binaries
+*.exe
+
+# Ignore environment files
+.env
+
+# Go build cache
+/bin/
